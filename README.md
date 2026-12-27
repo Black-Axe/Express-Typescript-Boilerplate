@@ -17,3 +17,10 @@
 #### Features
 Contains optional MongoDb connection via Mongoose, with sample Post model.
 Contains folder structure for controllers, models, and routes
+
+## Name and copyright
+
+Developed by [Black Axe™](https://blackaxe.ai).
+
+Black Axe™ and Black Axe Tech™ are trademarks claimed by Sherief Elsowiny.
+Copyright as stated in [LICENSE](LICENSE), which governs use of the code.
